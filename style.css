@@ -1,0 +1,42 @@
+.flag {
+    width: 90%;              
+    max-width: 1000px;     
+    aspect-ratio: 5 / 3;     
+    border: 1px solid black;
+    display: flex;
+    flex-direction: column;
+    margin: 80px auto;
+}
+
+#saffron {
+    background-color: #FF9933;
+    height: 33.33%;
+}
+
+#white {
+    background-color:#FFFFFF;
+    height: 33.33%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#ashoka-chakra {
+  width: 18%;             
+  aspect-ratio: 1 / 1;      
+
+  background-image: url("image.png");
+  background-size: contain;   
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#green {
+    background-color:#138808;
+    height: 33.33%;
+}
+h1 {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin-top: 10px;
+}
